@@ -1,5 +1,9 @@
 .venv/
+jobs/
 *.pdf
 *.wav
 *.m4b
-*.txt
+*.mp3
+__pycache__/
+prep.json
+prep.txt
